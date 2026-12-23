@@ -213,7 +213,7 @@ jobs:
       - uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05 # v2
         with:
           r-version: release
-      - uses: r-lib/actions/setup-tinytex@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05 # v2
+      - uses: r-lib/actions/setup-tinytex@1e03434f9fdf4224c0fdecbfa86c12cc9505979a # v2
       - name: Build the PDF reference manual
         run: R CMD Rd2pdf --no-preview --output=kfl1ou-manual.pdf .
       - name: Upload the PDF reference manual
