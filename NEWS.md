@@ -1,3 +1,7 @@
+# kfl1ou 3.0.24
+
+- Add a square project logo for software listings.
+
 # kfl1ou 3.0.23
 
 - Dependabot dependency update (automated metadata).
