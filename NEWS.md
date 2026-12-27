@@ -1,3 +1,8 @@
+# kfl1ou 3.0.26
+
+- Update the pinned R actions to 2.14.1 and the Pages artifact action to
+  5.0.1. Group future r-lib action updates in a single Dependabot request.
+
 # kfl1ou 3.0.25
 
 - Record roxygen2 8.1.2 in `DESCRIPTION` to match the version used in CI.

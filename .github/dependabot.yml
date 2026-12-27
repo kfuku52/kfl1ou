@@ -9,6 +9,9 @@ updates:
       timezone: Asia/Tokyo
     open-pull-requests-limit: 5
     groups:
+      r-lib-actions:
+        patterns:
+          - r-lib/actions/*
       codeql-action:
         patterns:
           - github/codeql-action/*
