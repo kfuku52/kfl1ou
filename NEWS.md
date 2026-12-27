@@ -1,3 +1,7 @@
+# kfl1ou 3.0.25
+
+- Record roxygen2 8.1.2 in `DESCRIPTION` to match the version used in CI.
+
 # kfl1ou 3.0.24
 
 - Add a square project logo for software listings.
