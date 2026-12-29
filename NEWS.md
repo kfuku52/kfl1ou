@@ -1,3 +1,8 @@
+# kfl1ou 3.0.28
+
+- Mark the repository as archived and link to NWKIT's guide to detecting
+  OU shifts without R.
+
 # kfl1ou 3.0.27
 
 - Dependabot dependency update (automated metadata).

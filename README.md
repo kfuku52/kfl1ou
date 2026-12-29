@@ -1,11 +1,17 @@
 # kfl1ou
 
+> [!IMPORTANT]
+> **This repository is archived.** [NWKIT](https://github.com/kfuku52/nwkit/blob/master/docs/guides/NATIVE_SHIFT.md)
+> provides equivalent OU shift detection without R via `nwkit shift --selection native`.
+> Native shift discovery and calibration are for research use only.
+> `--selection ic` still requires `kfl1ou`.
+
 [![R-CMD-check](https://github.com/kfuku52/kfl1ou/actions/workflows/R-CMD-check.yaml/badge.svg?branch=main)](https://github.com/kfuku52/kfl1ou/actions/workflows/R-CMD-check.yaml)
 [![CodeQL](https://github.com/kfuku52/kfl1ou/actions/workflows/codeql.yaml/badge.svg?branch=main)](https://github.com/kfuku52/kfl1ou/actions/workflows/codeql.yaml)
 [![License: GPL v3+](https://img.shields.io/badge/license-GPL%20v3%2B-blue.svg)](https://github.com/kfuku52/kfl1ou/blob/main/LICENSE)
 
-`kfl1ou` is an independently maintained fork of `l1ou` for detecting changes in
-adaptive trait optima on phylogenetic trees with Ornstein–Uhlenbeck models.
+`kfl1ou` is a fork of `l1ou` for detecting changes in adaptive trait optima
+on phylogenetic trees with Ornstein–Uhlenbeck models.
 It supports convergent regimes, multivariate evolutionary covariance,
 observation error, and uncertainty in shifts and phylogenies.
 
@@ -74,9 +80,8 @@ interpreting a selected model.
 - [Function reference](https://kfuku52.github.io/kfl1ou/reference/index.html) and [changelog](https://kfuku52.github.io/kfl1ou/news/index.html)
 - [Contributing](https://github.com/kfuku52/kfl1ou/blob/main/CONTRIBUTING.md) and [development commands](https://github.com/kfuku52/kfl1ou/blob/main/tools/README.md)
 
-For a development checkout, run `make bootstrap` once, then use focused tests
-and `make check`; run `make check-full` before submission. These guides and the
-reference site are the maintained documentation; a separate Wiki is not used.
+To test a local checkout, run `make bootstrap` once, then use `make check`
+for a quick check or `make check-full` for the full package check.
 
 ## Citation and license
 
